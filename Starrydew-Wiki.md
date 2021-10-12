@@ -1,7 +1,8 @@
+![Starrydew](https://raw.githubusercontent.com/UCKETX/Starrydew-Wiki/main/Starrydew.png)
 # Starrydew-Wiki
 ***作者：BluefishV (2719149077)***
 * StarryDew是基于JavaScript的我的世界基岩版WebSocket快速建造程序
-* 如要了解更多，请加QQ群：[956856716](https://qm.qq.com/cgi-bin/qm/qr?k=vV9gN1xvavBCBQF4AWousWY-0F1vjFuM&jump_from=webapi)
+* _如要了解更多，请加QQ群：[956856716](https://qm.qq.com/cgi-bin/qm/qr?k=vV9gN1xvavBCBQF4AWousWY-0F1vjFuM&jump_from=webapi)_
 
 ## 目录
 ### • [基础命令](https://github.com/UCKETX/Starrydew-tutorial/wiki/%E5%9F%BA%E7%A1%80%E5%91%BD%E4%BB%A4#%E5%9F%BA%E7%A1%80%E5%91%BD%E4%BB%A4)
