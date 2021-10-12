@@ -1,4 +1,4 @@
-### 配置文件
+### config.json文件
 ```
 config.json文件:
 
